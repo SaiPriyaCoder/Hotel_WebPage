@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+header {
+    background-color: #ff5733;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+}
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+.hero {
+    background-image: url('restaurant.jpg');
+    height: 200px;
+    background-size: cover;
+    color: black;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 50px;
+}
+.menu {
+    background-color: #e0e0e0;
+    padding: 20px;
+    margin-top: -100px;
+}
+.menu h2 {
+    margin-bottom: 15px;
+}
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+.menu-item {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+}
+.about {
+    background-color: #f4f4f4;
+    padding: 30px;
+    margin-top: 0;
+}
+.contact {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-top: 0;
+}
+footer {
+    background-color: #222;
+    color: white;
+    padding: 10px;
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.contact input, .contact textarea {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.contact button {
+    padding: 10px 20px;
+    background-color: #ff5733;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.contact button:hover {
+    background-color: #e04e28;
+}
